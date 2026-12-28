@@ -1,375 +1,121 @@
-<svg
-  width="1000"
-  height="260"
-  viewBox="0 0 1000 260"
-  xmlns="http://www.w3.org/2000/svg"
->
 
-  <!-- Background -->
-  <rect
-    width="1000"
-    height="260"
-    rx="18"
-    fill="#020617"
-  />
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="510">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111C2E"/>
+    </linearGradient>
+    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2DD4BF"/><stop offset="1" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="c3" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C4B5FD"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="c4" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FDBA74"/><stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="c5" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#86EFAC"/><stop offset="1" stop-color="#16A34A"/>
+    </linearGradient>
+    <linearGradient id="c6" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FDA4AF"/><stop offset="1" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
 
-  <!-- ================= SECURITY ================= -->
+  <rect width="1000" height="510" rx="20" fill="url(#bg)"/>
+  <rect x="1" y="1" width="998" height="508" rx="19" stroke="#263449"/>
 
-  <rect
-    x="15"
-    y="15"
-    width="230"
-    height="230"
-    rx="14"
-    fill="#0F172A"
-    stroke="#164E63"
-    stroke-width="2"
-  />
+  <!-- Header -->
+  <text x="38" y="48" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="25" font-weight="700">WHAT I DO</text>
+  <text x="38" y="73" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">Digital solutions that help businesses build, operate and grow.</text>
+  <rect x="38" y="91" width="924" height="1" fill="#263449"/>
+  <rect x="38" y="91" width="105" height="2" rx="1" fill="url(#c1)"/>
 
-  <!-- Icon -->
-  <text
-    x="130"
-    y="62"
-    text-anchor="middle"
-    font-size="32"
-  >
-    🔐
+  <!-- 1 Web Development -->
+  <rect x="30" y="112" width="300" height="170" rx="14" fill="#111D30" stroke="#293B52"/>
+  <rect x="30" y="112" width="300" height="2" rx="1" fill="url(#c1)"/>
+  <rect x="50" y="132" width="44" height="44" rx="11" fill="#38BDF8" fill-opacity=".12"/>
+  <rect x="60" y="143" width="24" height="21" rx="3" stroke="#38BDF8" stroke-width="1.7"/>
+  <path d="M60 149H84M66 155L70 159L76 153" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="107" y="151" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="16" font-weight="700">Web Development</text>
+  <text x="50" y="204" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="12">
+    <tspan x="50">Responsive websites and full-stack</tspan>
+    <tspan x="50" dy="20">web applications built around</tspan>
+    <tspan x="50" dy="20">real business requirements.</tspan>
   </text>
+  <text x="50" y="263" fill="#38BDF8" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">FRONTEND + BACKEND</text>
 
-  <!-- Title -->
-  <text
-    x="130"
-    y="100"
-    text-anchor="middle"
-    fill="#38BDF8"
-    font-family="Fira Code, monospace"
-    font-size="17"
-    font-weight="700"
-    letter-spacing="1"
-  >
-    SECURITY
+  <!-- 2 SaaS -->
+  <rect x="350" y="112" width="300" height="170" rx="14" fill="#111D30" stroke="#293B52"/>
+  <rect x="350" y="112" width="300" height="2" rx="1" fill="url(#c2)"/>
+  <rect x="370" y="132" width="44" height="44" rx="11" fill="#2DD4BF" fill-opacity=".12"/>
+  <rect x="380" y="143" width="24" height="21" rx="3" stroke="#2DD4BF" stroke-width="1.7"/>
+  <path d="M380 150H404M386 155H398M386 160H394" stroke="#2DD4BF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="427" y="151" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="16" font-weight="700">SaaS &amp; Custom Apps</text>
+  <text x="370" y="204" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="12">
+    <tspan x="370">Custom platforms, dashboards,</tspan>
+    <tspan x="370" dy="20">admin panels and tools that turn</tspan>
+    <tspan x="370" dy="20">complex workflows into simple ones.</tspan>
   </text>
+  <text x="370" y="263" fill="#2DD4BF" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">PRODUCTS + PLATFORMS</text>
 
-  <!-- Divider -->
-  <line
-    x1="55"
-    y1="115"
-    x2="205"
-    y2="115"
-    stroke="#164E63"
-    stroke-width="1"
-  />
-
-  <!-- Content -->
-  <text
-    x="130"
-    y="145"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    Zero-Knowledge
+  <!-- 3 Automation -->
+  <rect x="670" y="112" width="300" height="170" rx="14" fill="#111D30" stroke="#293B52"/>
+  <rect x="670" y="112" width="300" height="2" rx="1" fill="url(#c3)"/>
+  <rect x="690" y="132" width="44" height="44" rx="11" fill="#A78BFA" fill-opacity=".12"/>
+  <circle cx="712" cy="154" r="8" stroke="#A78BFA" stroke-width="1.7"/>
+  <path d="M712 140V146M712 162V168M698 154H704M720 154H726M702 144L706 148M718 160L722 164" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="747" y="151" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="16" font-weight="700">Business Automation</text>
+  <text x="690" y="204" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="12">
+    <tspan x="690">Automate repetitive operations with</tspan>
+    <tspan x="690" dy="20">n8n workflows, APIs, webhooks</tspan>
+    <tspan x="690" dy="20">and AI-powered integrations.</tspan>
   </text>
+  <text x="690" y="263" fill="#A78BFA" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">WORKFLOW AUTOMATION</text>
 
-  <text
-    x="130"
-    y="170"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    Encryption
+  <!-- 4 APIs -->
+  <rect x="30" y="300" width="300" height="170" rx="14" fill="#111D30" stroke="#293B52"/>
+  <rect x="30" y="300" width="300" height="2" rx="1" fill="url(#c4)"/>
+  <rect x="50" y="320" width="44" height="44" rx="11" fill="#FDBA74" fill-opacity=".12"/>
+  <path d="M65 334L58 342L65 350M79 334L86 342L79 350M75 331L69 353" stroke="#FDBA74" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="107" y="339" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="16" font-weight="700">API &amp; Integrations</text>
+  <text x="50" y="392" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="12">
+    <tspan x="50">Connect applications, databases,</tspan>
+    <tspan x="50" dy="20">payment services and third-party</tspan>
+    <tspan x="50" dy="20">platforms through reliable APIs.</tspan>
   </text>
+  <text x="50" y="451" fill="#FDBA74" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">CONNECT + INTEGRATE</text>
 
-  <text
-    x="130"
-    y="195"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    WebAuthn
+  <!-- 5 Ecommerce -->
+  <rect x="350" y="300" width="300" height="170" rx="14" fill="#111D30" stroke="#293B52"/>
+  <rect x="350" y="300" width="300" height="2" rx="1" fill="url(#c5)"/>
+  <rect x="370" y="320" width="44" height="44" rx="11" fill="#86EFAC" fill-opacity=".12"/>
+  <path d="M380 337H404L401 351H383L380 337Z" stroke="#86EFAC" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M378 333H382L383 337M386 356H386.1M399 356H399.1" stroke="#86EFAC" stroke-width="2" stroke-linecap="round"/>
+  <text x="427" y="339" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="16" font-weight="700">E-commerce Solutions</text>
+  <text x="370" y="392" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="12">
+    <tspan x="370">Build online stores and shopping</tspan>
+    <tspan x="370" dy="20">experiences with product, order</tspan>
+    <tspan x="370" dy="20">and payment workflows.</tspan>
   </text>
+  <text x="370" y="451" fill="#86EFAC" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">SELL • MANAGE • GROW</text>
 
-  <text
-    x="130"
-    y="220"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    Secure Systems
+  <!-- 6 Consulting -->
+  <rect x="670" y="300" width="300" height="170" rx="14" fill="#111D30" stroke="#293B52"/>
+  <rect x="670" y="300" width="300" height="2" rx="1" fill="url(#c6)"/>
+  <rect x="690" y="320" width="44" height="44" rx="11" fill="#FDA4AF" fill-opacity=".12"/>
+  <path d="M700 332H724V349H711L705 355V349H700V332Z" stroke="#FDA4AF" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M705 338H719M705 343H716" stroke="#FDA4AF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="747" y="339" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="16" font-weight="700">Technical Consulting</text>
+  <text x="690" y="392" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="12">
+    <tspan x="690">Evaluate technical requirements,</tspan>
+    <tspan x="690" dy="20">choose practical technologies and</tspan>
+    <tspan x="690" dy="20">plan reliable implementation.</tspan>
   </text>
+  <text x="690" y="451" fill="#FDA4AF" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">PLAN • ADVISE • IMPROVE</text>
 
-
-  <!-- ================= PAYMENTS ================= -->
-
-  <rect
-    x="260"
-    y="15"
-    width="230"
-    height="230"
-    rx="14"
-    fill="#0F172A"
-    stroke="#164E63"
-    stroke-width="2"
-  />
-
-  <text
-    x="375"
-    y="62"
-    text-anchor="middle"
-    font-size="32"
-  >
-    💳
-  </text>
-
-  <text
-    x="375"
-    y="100"
-    text-anchor="middle"
-    fill="#22D3EE"
-    font-family="Fira Code, monospace"
-    font-size="17"
-    font-weight="700"
-    letter-spacing="1"
-  >
-    PAYMENTS
-  </text>
-
-  <line
-    x1="300"
-    y1="115"
-    x2="450"
-    y2="115"
-    stroke="#164E63"
-    stroke-width="1"
-  />
-
-  <text
-    x="375"
-    y="145"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    Stripe
-  </text>
-
-  <text
-    x="375"
-    y="170"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    Webhooks
-  </text>
-
-  <text
-    x="375"
-    y="195"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    3DS / SCA
-  </text>
-
-  <text
-    x="375"
-    y="220"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    Transactions
-  </text>
-
-
-  <!-- ================= REALTIME ================= -->
-
-  <rect
-    x="505"
-    y="15"
-    width="230"
-    height="230"
-    rx="14"
-    fill="#0F172A"
-    stroke="#164E63"
-    stroke-width="2"
-  />
-
-  <text
-    x="620"
-    y="62"
-    text-anchor="middle"
-    font-size="32"
-  >
-    ⚡
-  </text>
-
-  <text
-    x="620"
-    y="100"
-    text-anchor="middle"
-    fill="#38BDF8"
-    font-family="Fira Code, monospace"
-    font-size="17"
-    font-weight="700"
-    letter-spacing="1"
-  >
-    REALTIME
-  </text>
-
-  <line
-    x1="545"
-    y1="115"
-    x2="695"
-    y2="115"
-    stroke="#164E63"
-    stroke-width="1"
-  />
-
-  <text
-    x="620"
-    y="145"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    Socket.io
-  </text>
-
-  <text
-    x="620"
-    y="170"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    WebSockets
-  </text>
-
-  <text
-    x="620"
-    y="195"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    LiveKit
-  </text>
-
-  <text
-    x="620"
-    y="220"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    Event Systems
-  </text>
-
-
-  <!-- ================= AI SYSTEMS ================= -->
-
-  <rect
-    x="750"
-    y="15"
-    width="235"
-    height="230"
-    rx="14"
-    fill="#0F172A"
-    stroke="#164E63"
-    stroke-width="2"
-  />
-
-  <text
-    x="867"
-    y="62"
-    text-anchor="middle"
-    font-size="32"
-  >
-    🤖
-  </text>
-
-  <text
-    x="867"
-    y="100"
-    text-anchor="middle"
-    fill="#14B8A6"
-    font-family="Fira Code, monospace"
-    font-size="17"
-    font-weight="700"
-    letter-spacing="1"
-  >
-    AI SYSTEMS
-  </text>
-
-  <line
-    x1="790"
-    y1="115"
-    x2="945"
-    y2="115"
-    stroke="#164E63"
-    stroke-width="1"
-  />
-
-  <text
-    x="867"
-    y="145"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    MCP
-  </text>
-
-  <text
-    x="867"
-    y="170"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    AI Agents
-  </text>
-
-  <text
-    x="867"
-    y="195"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    Automation
-  </text>
-
-  <text
-    x="867"
-    y="220"
-    text-anchor="middle"
-    fill="#CBD5E1"
-    font-family="Fira Code, monospace"
-    font-size="13"
-  >
-    AI Pipelines
-  </text>
-
+  <text x="500" y="493" text-anchor="middle" fill="#64748B" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.2">BUILDING SOFTWARE THAT SOLVES REAL BUSINESS PROBLEMS</text>
 </svg>
