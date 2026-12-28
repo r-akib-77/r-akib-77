@@ -47,7 +47,7 @@ I turn ideas into production-ready products across **web, backend, AI, payments,
   alt="About Animation"
 />
 
-<br/>
+<br/><br/>
 
 <img
   src="./assets/profile-info.svg"
@@ -82,8 +82,8 @@ I turn ideas into production-ready products across **web, backend, AI, payments,
 </div>
 
 <table width="100%">
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
 ### AHS Vault
 
@@ -95,8 +95,8 @@ Zero-knowledge biometric vault with encrypted storage and secure device pairing.
 
 <a href="https://github.com/britsync07-prog/ahs-app">View Repository →</a>
 
-</td>
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
 ### BritCRM
 
@@ -108,11 +108,11 @@ Self-hosted CRM with realtime communication, billing, meetings and MCP.
 
 <a href="https://github.com/britsync07-prog/crm">View Repository →</a>
 
-</td>
-</tr>
+    </td>
 
-<tr>
-<td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
 ### BlackDesck
 
@@ -124,8 +124,8 @@ Consultation platform with Stripe Connect payouts and 3DS checkout.
 
 <a href="https://github.com/britsync07-prog/stripepay">View Repository →</a>
 
-</td>
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
 ### BritTrade AI
 
@@ -137,11 +137,11 @@ Crypto signal engine with automated execution and paper/live parity.
 
 <a href="https://github.com/britsync07-prog/britTrade">View Repository →</a>
 
-</td>
-</tr>
+    </td>
 
-<tr>
-<td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
 ### BritTube
 
@@ -153,8 +153,8 @@ AI video generation pipeline with public API and MCP server.
 
 <a href="https://github.com/britsync07-prog/BritTube">View Repository →</a>
 
-</td>
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
 ### MailSender
 
@@ -166,11 +166,11 @@ Multi-tenant email infrastructure with SMTP, DKIM/SPF and warmup.
 
 <a href="https://github.com/britsync07-prog/mailsender">View Repository →</a>
 
-</td>
-</tr>
+    </td>
 
-<tr>
-<td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
 ### LeadHunter
 
@@ -182,8 +182,8 @@ B2B lead-generation platform with scraping, newsletters and tracking.
 
 <a href="https://github.com/britsync07-prog/testingit">View Repository →</a>
 
-</td>
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
 ### More Systems
 
@@ -193,8 +193,9 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
 
 `AI` `MCP` `SaaS` `Automation`
 
-</td>
-</tr>
+    </td>
+
+  </tr>
 </table>
 
 ---
@@ -209,14 +210,20 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
   <img
     src="./assets/null-pointer-team.svg"
     width="100%"
-    alt="Null Pointers — Team Leader Rakibul Hasan Rakib"
-  />
+    alt="Null Pointers — Team Leader"
+/>
 </a>
+
+<br/><br/>
+
 <img
   src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=1800&pause=700&color=38BDF8&center=true&vCenter=true&width=700&lines=THINK+%E2%86%92+CODE+%E2%86%92+DEBUG+%E2%86%92+AC;ALGORITHMS+%7C+DATA+STRUCTURES+%7C+PROBLEM+SOLVING;COMPETITIVE+PROGRAMMING+TEAM"
   width="90%"
   alt="Competitive Programming Animation"
 />
+
+<br/><br/>
+
 <img
   src="./assets/null-pointer.svg"
   width="90%"
@@ -227,69 +234,75 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
 
 ---
 
-<div align="center">
-
 ## `05 / TECH STACK`
 
-<table>
-<tr>
-<td><strong>Languages</strong></td>
-<td>
-<img src="https://skillicons.dev/icons?i=ts,js,python,php,cpp" height="40" alt="TypeScript, JavaScript, Python, PHP, C++"/>
-</td>
-</tr>
-
-<tr>
-<td><strong>Frontend</strong></td>
-<td>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,sass" height="40" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, Sass"/>
-</td>
-</tr>
-
-<tr>
-<td><strong>Backend</strong></td>
-<td>
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,wordpress,graphql" height="40" alt="Node.js, Express.js, Laravel, WordPress, GraphQL"/>
-</td>
-</tr>
-
-<tr>
-<td><strong>Data</strong></td>
-<td>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,redis,prisma" height="40" alt="MongoDB, MySQL, SQLite, Redis, Prisma"/>
-</td>
-</tr>
-
-<tr>
-<td><strong>Automation</strong></td>
-<td>
-<img src="https://cdn.simpleicons.org/n8n" height="32" alt="n8n" title="n8n"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/google" height="32" alt="Google APIs" title="Google APIs"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/telegram" height="32" alt="Telegram Bot API" title="Telegram Bot API"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/binance" height="32" alt="Binance API" title="Binance API"/>
-<br/>
-<sub>n8n · Google APIs · Telegram Bot API · Binance API</sub>
-</td>
-</tr>
-
-<tr>
-<td><strong>DevOps</strong></td>
-<td>
-<img src="https://skillicons.dev/icons?i=linux,docker,cloudflare,githubactions,git" height="40" alt="Linux, Docker, Cloudflare, GitHub Actions, Git"/>
-</td>
-</tr>
-
-<tr>
-<td><strong>Testing</strong></td>
-<td>
-<img src="https://skillicons.dev/icons?i=vitest" height="40" alt="Vitest" title="Vitest"/>&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" height="40" alt="Playwright" title="Playwright"/>&nbsp;&nbsp;
-<code>Supertest</code>
-</td>
-</tr>
+<table width="100%" align="center">
+  <tbody>
+    <tr>
+      <td width="18%" align="center" valign="middle">
+        <strong>Languages</strong>
+      </td>
+      <td width="82%" valign="middle">
+        <img src="https://skillicons.dev/icons?i=ts,js,python,php,cpp" height="42" alt="TypeScript, JavaScript, Python, PHP, C++"/>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">
+        <strong>Frontend</strong>
+      </td>
+      <td valign="middle">
+        <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,sass" height="42" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, Sass"/>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">
+        <strong>Backend</strong>
+      </td>
+      <td valign="middle">
+        <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,wordpress,graphql" height="42" alt="Node.js, Express.js, Laravel, WordPress, GraphQL"/>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">
+        <strong>Databases</strong>
+      </td>
+      <td valign="middle">
+        <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,redis,prisma" height="42" alt="MongoDB, MySQL, SQLite, Redis, Prisma"/>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">
+        <strong>Automation</strong>
+      </td>
+      <td valign="middle">
+        <img src="https://cdn.simpleicons.org/n8n" height="38" alt="n8n" title="n8n"/>&nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/google" height="38" alt="Google APIs" title="Google APIs"/>&nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/telegram" height="38" alt="Telegram Bot API" title="Telegram Bot API"/>&nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/binance" height="38" alt="Binance API" title="Binance API"/>
+        <br/>
+        <sub>n8n · Google APIs · Telegram Bot API · Binance API</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">
+        <strong>DevOps</strong>
+      </td>
+      <td valign="middle">
+        <img src="https://skillicons.dev/icons?i=linux,docker,cloudflare,githubactions,git" height="42" alt="Linux, Docker, Cloudflare, GitHub Actions, Git"/>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">
+        <strong>Testing</strong>
+      </td>
+      <td valign="middle">
+        <img src="https://skillicons.dev/icons?i=vitest" height="42" alt="Vitest" title="Vitest"/>&nbsp;&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" height="42" alt="Playwright" title="Playwright"/>&nbsp;&nbsp;
+        <code>Supertest</code>
+      </td>
+    </tr>
+  </tbody>
 </table>
-
-</div>
 
 ---
 
@@ -326,7 +339,7 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
 <a href="https://github.com/r-akib-77">
   <img
     src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=r-akib-77&theme=github_dark"
-    width="95%"
+    width="100%"
     alt="GitHub Profile Summary"
   />
 </a>
@@ -346,6 +359,8 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
   width="90%"
   alt="Terminal Animation"
 />
+
+<br/><br/>
 
 <img
   src="./assets/terminal.svg"
