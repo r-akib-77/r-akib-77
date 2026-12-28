@@ -180,68 +180,61 @@ I turn ideas into production-ready products across
 
 <h2 align="center">05 / TECH STACK</h2>
 
-<table width="100%">
+<table width="100%" cellpadding="18" cellspacing="0">
   <tbody>
     <tr>
-      <td width="18%" align="center" valign="middle">
+      <td width="20%" align="center" valign="middle">
         <strong>Languages</strong>
       </td>
-      <td width="82%" valign="middle">
-        <img src="https://skillicons.dev/icons?i=ts,js,python,php,cpp" height="42" alt="TypeScript, JavaScript, Python, PHP, C++"/>
+      <td width="80%" valign="middle">
+        <img src="https://skillicons.dev/icons?i=c,cpp,go,ts,js,python,php" height="48" alt="C, C++, Go ,TypeScript, JavaScript, Python, PHP"/>
       </td>
     </tr>
     <tr>
-      <td align="center" valign="middle">
-        <strong>Frontend</strong>
-      </td>
+      <td align="center" valign="middle"><strong>Frontend</strong></td>
       <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,sass" height="42" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, Sass"/>
+        <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,sass" height="48" alt="React, Next.js, HTML, CSS, Tailwind CSS, Sass"/>
       </td>
     </tr>
     <tr>
-      <td align="center" valign="middle">
-        <strong>Backend</strong>
-      </td>
+      <td align="center" valign="middle"><strong>Backend</strong></td>
       <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,wordpress,graphql" height="42" alt="Node.js, Express.js, Laravel, WordPress, GraphQL"/>
+        <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel,wordpress,graphql" height="48" alt="Node.js, Express, FastAPI, Laravel, WordPress, GraphQL"/>
       </td>
     </tr>
     <tr>
-      <td align="center" valign="middle">
-        <strong>Databases</strong>
-      </td>
+      <td align="center" valign="middle"><strong>Databases</strong></td>
       <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,redis,prisma" height="42" alt="MongoDB, MySQL, SQLite, Redis, Prisma"/>
+        <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,redis,prisma" height="48" alt="MongoDB, MySQL, SQLite, Redis, Prisma"/>
       </td>
     </tr>
     <tr>
-      <td align="center" valign="middle">
-        <strong>Automation</strong>
-      </td>
+      <td align="center" valign="middle"><strong>Automation</strong></td>
       <td valign="middle">
-        <img src="https://cdn.simpleicons.org/n8n" height="38" alt="n8n" title="n8n"/>&nbsp;&nbsp;
-        <img src="https://cdn.simpleicons.org/google" height="38" alt="Google APIs" title="Google APIs"/>&nbsp;&nbsp;
-        <img src="https://cdn.simpleicons.org/telegram" height="38" alt="Telegram Bot API" title="Telegram Bot API"/>&nbsp;&nbsp;
-        <img src="https://cdn.simpleicons.org/binance" height="38" alt="Binance API" title="Binance API"/>
+        <img src="https://cdn.simpleicons.org/n8n" height="42" alt="n8n"/>
+        &nbsp;&nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/google" height="42" alt="Google APIs"/>
+        &nbsp;&nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/telegram" height="42" alt="Telegram Bot API"/>
+        &nbsp;&nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/binance" height="42" alt="Binance API"/>
         <br/>
-        <sub>n8n · Google APIs · Telegram Bot API · Binance API</sub>
+        <sub></sub>
       </td>
     </tr>
     <tr>
-      <td align="center" valign="middle">
-        <strong>DevOps</strong>
-      </td>
+      <td align="center" valign="middle"><strong>DevOps</strong></td>
       <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=linux,docker,cloudflare,githubactions,git" height="42" alt="Linux, Docker, Cloudflare, GitHub Actions, Git"/>
+        <img src="https://skillicons.dev/icons?i=linux,docker,cloudflare,githubactions,git" height="48" alt="Linux, Docker, Cloudflare, GitHub Actions, Git"/>
       </td>
     </tr>
     <tr>
-      <td align="center" valign="middle">
-        <strong>Testing</strong>
-      </td>
+      <td align="center" valign="middle"><strong>Testing &amp; Tools</strong></td>
       <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=vitest" height="42" alt="Vitest" title="Vitest"/>&nbsp;&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" height="42" alt="Playwright" title="Playwright"/>&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=vitest,postman" height="48" alt="Vitest, Postman"/>
+        &nbsp;&nbsp;&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" height="48" alt="Playwright"/>
+        &nbsp;&nbsp;&nbsp;
         <code>Supertest</code>
       </td>
     </tr>
