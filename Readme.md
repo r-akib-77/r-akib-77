@@ -1,10 +1,6 @@
 <div align="center">
 
-<img
-  src="./assets/hero.svg"
-  width="100%"
-  alt="Rakibul Hasan Rakib — Full-Stack Engineer"
-/>
+<img src="./assets/hero.svg" width="100%" alt="Rakibul Hasan Rakib — Full-Stack Engineer"/>
 
 <br/><br/>
 
@@ -27,182 +23,130 @@
 
 </div>
 
----
+<hr/>
+
+<h2 align="center">01 / ABOUT</h2>
 
 <div align="center">
 
-## `01 / ABOUT`
+<h3>Full-Stack Engineer · Product Builder</h3>
 
-<br/>
+<p>
+I turn ideas into production-ready products across
+<strong>web, backend, AI, payments, realtime systems, security, and infrastructure.</strong>
+</p>
 
-### Full-Stack Engineer · Product Builder
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=1000&color=F97316&center=true&vCenter=true&width=950&height=70&lines=FULL+STACK+ENGINEERING+%7C+SYSTEM+ARCHITECTURE;AI+INTEGRATION+%7C+BUSINESS+AUTOMATION;SCALABLE+BACKENDS+%7C+REALTIME+SYSTEMS;IDEA+%E2%86%92+ARCHITECTURE+%E2%86%92+ENGINEERING+%E2%86%92+PRODUCTION"
+    width="95%"
+    alt="Full Stack Engineering and System Architecture"
+  />
+</p>
 
-I turn ideas into production-ready products across **web, backend, AI, payments, realtime systems, security, and infrastructure**.
-
-<br/>
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2200&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=PRODUCT+ENGINEERING+%7C+AI+%7C+REALTIME+%7C+PAYMENTS+%7C+INFRASTRUCTURE;IDEA+%E2%86%92+ARCHITECTURE+%E2%86%92+CODE+%E2%86%92+PRODUCTION"
-  width="90%"
-  alt="About Animation"
-/>
-
-<br/><br/>
-
-<img
-  src="./assets/profile-info.svg"
-  width="100%"
-  alt="Profile Information"
-/>
+<img src="./assets/profile-info.svg" width="100%" alt="Profile Information"/>
 
 </div>
 
----
+<hr/>
+
+<h2 align="center">02 / WHAT I BUILD</h2>
 
 <div align="center">
 
-## `02 / WHAT I BUILD`
-
 <br/>
 
-<img
-  src="./assets/what-i-build.svg"
-  width="100%"
-  alt="What I Build"
-/>
+<img src="./assets/what-i-build.svg" width="100%" alt="What I Build"/>
 
 </div>
 
----
+<hr/>
 
-<div align="center">
-
-## `03 / FEATURED SYSTEMS`
-
-</div>
+<h2 align="center">03 / FEATURED SYSTEMS</h2>
+<p align="center">A selection of products, platforms, and engineering systems.</p>
 
 <table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-
-### AHS Vault
-
-Zero-knowledge biometric vault with encrypted storage and secure device pairing.
-
-**Stack:** `Go` `Rust` `Tauri` `React` `Kotlin`
-
-<br/>
-
-<a href="https://github.com/britsync07-prog/ahs-app">View Repository →</a>
-
-    </td>
-    <td width="50%" valign="top">
-
-### BritCRM
-
-Self-hosted CRM with realtime communication, billing, meetings and MCP.
-
-**Stack:** `Next.js` `Prisma` `PostgreSQL` `LiveKit`
-
-<br/>
-
-<a href="https://github.com/britsync07-prog/crm">View Repository →</a>
-
-    </td>
-
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### BlackDesck
-
-Consultation platform with Stripe Connect payouts and 3DS checkout.
-
-**Stack:** `Laravel` `React` `Stripe`
-
-<br/>
-
-<a href="https://github.com/britsync07-prog/stripepay">View Repository →</a>
-
-    </td>
-    <td width="50%" valign="top">
-
-### BritTrade AI
-
-Crypto signal engine with automated execution and paper/live parity.
-
-**Stack:** `Node.js` `CCXT` `Kotlin`
-
-<br/>
-
-<a href="https://github.com/britsync07-prog/britTrade">View Repository →</a>
-
-    </td>
-
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### BritTube
-
-AI video generation pipeline with public API and MCP server.
-
-**Stack:** `FastAPI` `Next.js` `MoviePy`
-
-<br/>
-
-<a href="https://github.com/britsync07-prog/BritTube">View Repository →</a>
-
-    </td>
-    <td width="50%" valign="top">
-
-### MailSender
-
-Multi-tenant email infrastructure with SMTP, DKIM/SPF and warmup.
-
-**Stack:** `TypeScript` `PostgreSQL` `Redis`
-
-<br/>
-
-<a href="https://github.com/britsync07-prog/mailsender">View Repository →</a>
-
-    </td>
-
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### LeadHunter
-
-B2B lead-generation platform with scraping, newsletters and tracking.
-
-**Stack:** `Puppeteer` `SQLite` `Stripe`
-
-<br/>
-
-<a href="https://github.com/britsync07-prog/testingit">View Repository →</a>
-
-    </td>
-    <td width="50%" valign="top">
-
-### More Systems
-
-Building and experimenting with **AI automation, MCP servers, SaaS products, developer tooling, and infrastructure**.
-
-<br/>
-
-`AI` `MCP` `SaaS` `Automation`
-
-    </td>
-
-  </tr>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <p><strong>01 &nbsp; / &nbsp; SECURITY &amp; PRIVACY</strong></p>
+        <h3>AHS Vault</h3>
+        <p>Zero-knowledge biometric vault designed for encrypted storage, biometric authentication, and secure device pairing.</p>
+        <p><strong>TECH STACK</strong></p>
+        <p>
+          <code>Go</code> <code>Rust</code> <code>Tauri</code>
+          <code>React</code> <code>Kotlin</code>
+        </p>
+        <p><a href="https://github.com/britsync07-prog/ahs-app"><strong>Explore Repository ↗</strong></a></p>
+      </td>
+      <td width="50%" valign="top">
+        <p><strong>02 &nbsp; / &nbsp; BUSINESS MANAGEMENT</strong></p>
+        <h3>BritCRM</h3>
+        <p>Self-hosted CRM bringing realtime communication, billing, meetings, and MCP-powered workflows into one platform.</p>
+        <p><strong>TECH STACK</strong></p>
+        <p>
+          <code>Next.js</code> <code>Prisma</code>
+          <code>PostgreSQL</code> <code>LiveKit</code>
+        </p>
+        <p><a href="https://github.com/britsync07-prog/crm"><strong>Explore Repository ↗</strong></a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <p><strong>03 &nbsp; / &nbsp; PAYMENTS &amp; CONSULTATION</strong></p>
+        <h3>BlackDesck</h3>
+        <p>Consultation platform featuring integrated payments, Stripe Connect payouts, and secure 3D Secure checkout.</p>
+        <p><strong>TECH STACK</strong></p>
+        <p>
+          <code>Laravel</code> <code>React</code> <code>Stripe</code>
+        </p>
+        <p><a href="https://github.com/britsync07-prog/stripepay"><strong>Explore Repository ↗</strong></a></p>
+      </td>
+      <td width="50%" valign="top">
+        <p><strong>04 &nbsp; / &nbsp; FINTECH &amp; AUTOMATION</strong></p>
+        <h3>BritTrade AI</h3>
+        <p>Crypto signal engine with automated trade execution and consistent paper-trading and live-trading workflows.</p>
+        <p><strong>TECH STACK</strong></p>
+        <p>
+          <code>Node.js</code> <code>CCXT</code> <code>Kotlin</code>
+        </p>
+        <p><a href="https://github.com/britsync07-prog/britTrade"><strong>Explore Repository ↗</strong></a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <p><strong>05 &nbsp; / &nbsp; AI &amp; MEDIA ENGINEERING</strong></p>
+        <h3>BritTube</h3>
+        <p>AI-powered video generation pipeline with a public API and MCP server for programmatic media workflows.</p>
+        <p><strong>TECH STACK</strong></p>
+        <p>
+          <code>FastAPI</code> <code>Next.js</code> <code>MoviePy</code>
+        </p>
+        <p><a href="https://github.com/britsync07-prog/BritTube"><strong>Explore Repository ↗</strong></a></p>
+      </td>
+      <td width="50%" valign="top">
+        <p><strong>06 &nbsp; / &nbsp; EMAIL INFRASTRUCTURE</strong></p>
+        <h3>MailSender</h3>
+        <p>Multi-tenant email infrastructure with SMTP delivery, DKIM/SPF configuration, and automated email warmup.</p>
+        <p><strong>TECH STACK</strong></p>
+        <p>
+          <code>TypeScript</code> <code>PostgreSQL</code> <code>Redis</code>
+        </p>
+        <p><a href="https://github.com/britsync07-prog/mailsender"><strong>Explore Repository ↗</strong></a></p>
+      </td>
+    </tr>
+  </tbody>
 </table>
 
----
+<p align="center">
+  <sub>Building reliable systems through thoughtful engineering, automation, and product-focused development.</sub>
+</p>
+
+<hr/>
+
+<h2 align="center">04 / TEAM &amp; COMPETITIVE PROGRAMMING</h2>
 
 <div align="center">
-
-## `04 / TEAM & COMPETITIVE PROGRAMMING`
 
 <br/>
 
@@ -214,15 +158,15 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
 />
 </a>
 
-<br/><br/>
+<br/>
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=1800&pause=700&color=38BDF8&center=true&vCenter=true&width=700&lines=THINK+%E2%86%92+CODE+%E2%86%92+DEBUG+%E2%86%92+AC;ALGORITHMS+%7C+DATA+STRUCTURES+%7C+PROBLEM+SOLVING;COMPETITIVE+PROGRAMMING+TEAM"
-  width="90%"
-  alt="Competitive Programming Animation"
-/>
-
-<br/><br/>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=1000&height=100&lines=THINK+DEEPER.+CODE+SMARTER.+SOLVE+BETTER.;DATA+STRUCTURES+%7C+ALGORITHMS+%7C+OPTIMIZATION;COMPETITIVE+PROGRAMMING+%7C+PROBLEM+SOLVING;C%2B%2B+%7C+CODEFORCES+%7C+ICPC"
+    width="100%"
+    alt="Think Deeper. Code Smarter. Solve Better. | Data Structures | Algorithms | Competitive Programming"
+  />
+</p>
 
 <img
   src="./assets/null-pointer.svg"
@@ -232,11 +176,11 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
 
 </div>
 
----
+<hr/>
 
-## `05 / TECH STACK`
+<h2 align="center">05 / TECH STACK</h2>
 
-<table width="100%" align="center">
+<table width="100%">
   <tbody>
     <tr>
       <td width="18%" align="center" valign="middle">
@@ -304,11 +248,11 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
   </tbody>
 </table>
 
----
+<hr/>
+
+<h2 align="center">06 / HOW I APPROACH DEVELOPMENT</h2>
 
 <div align="center">
-
-## `06 / HOW I APPROACH DEVELOPMENT`
 
 <br/>
 
@@ -320,11 +264,11 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
 
 </div>
 
----
+<hr/>
+
+<h2 align="center">07 / GITHUB ACTIVITY</h2>
 
 <div align="center">
-
-## `07 / GITHUB ACTIVITY`
 
 <br/>
 
@@ -338,7 +282,7 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
 
 <a href="https://github.com/r-akib-77">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=r-akib-77&theme=github_dark"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=r-akib-77&amp;theme=github_dark"
     width="100%"
     alt="GitHub Profile Summary"
   />
@@ -346,11 +290,11 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
 
 </div>
 
----
+<hr/>
+
+<h2 align="center">08 / CONTACT</h2>
 
 <div align="center">
-
-## `08 / CONTACT`
 
 <br/>
 
@@ -370,8 +314,10 @@ Building and experimenting with **AI automation, MCP servers, SaaS products, dev
 
 </div>
 
+<br/>
+
 <img
   width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0EA5E9,45:0891B2,75:164E63,100:020617&section=footer"
+  src="https://capsule-render.vercel.app/api?type=waving&amp;height=150&amp;color=0:0EA5E9,45:0891B2,75:164E63,100:020617&amp;section=footer"
   alt="Footer"
 />
