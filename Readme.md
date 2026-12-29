@@ -197,9 +197,7 @@ I turn ideas into production-ready products across
       <td valign="middle">
         <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,sass" height="48" alt="React, Next.js, HTML, CSS, Tailwind CSS, Sass"/>
         &nbsp;&nbsp;&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" height="48" alt="React Native"/>
-        &nbsp;&nbsp;&nbsp;
-        <img src="https://cdn.simpleicons.org/expo" height="48" alt="Expo"/>
+        <code>React Native</code> <code>Expo</code>
       </td>
     </tr>
     <tr>
@@ -213,7 +211,7 @@ I turn ideas into production-ready products across
       <td valign="middle">
         <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,redis,prisma,postgres" height="48" alt="MongoDB, MySQL, SQLite, Redis, Prisma, PostgreSQL"/>
         &nbsp;&nbsp;&nbsp;
-        <img src="https://cdn.simpleicons.org/drizzle" height="48" alt="Drizzle ORM"/>
+        <code>Drizzle</code>
       </td>
     </tr>
     <tr>
