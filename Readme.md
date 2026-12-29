@@ -196,18 +196,24 @@ I turn ideas into production-ready products across
       <td align="center" valign="middle"><strong>Frontend</strong></td>
       <td valign="middle">
         <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,sass" height="48" alt="React, Next.js, HTML, CSS, Tailwind CSS, Sass"/>
+        &nbsp;&nbsp;&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" height="48" alt="React Native"/>
+        &nbsp;&nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/expo" height="48" alt="Expo"/>
       </td>
     </tr>
     <tr>
       <td align="center" valign="middle"><strong>Backend</strong></td>
       <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel,wordpress,graphql" height="48" alt="Node.js, Express, FastAPI, Laravel, WordPress, GraphQL"/>
+        <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel,wordpress,graphql,dotnet" height="48" alt="Node.js, Express, FastAPI, Laravel, WordPress, GraphQL, .NET Web API"/>
       </td>
     </tr>
     <tr>
       <td align="center" valign="middle"><strong>Databases</strong></td>
       <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,redis,prisma" height="48" alt="MongoDB, MySQL, SQLite, Redis, Prisma"/>
+        <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,redis,prisma,postgres" height="48" alt="MongoDB, MySQL, SQLite, Redis, Prisma, PostgreSQL"/>
+        &nbsp;&nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/drizzle" height="48" alt="Drizzle ORM"/>
       </td>
     </tr>
     <tr>
