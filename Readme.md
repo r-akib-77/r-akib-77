@@ -93,17 +93,7 @@ I turn ideas into production-ready products across
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <p><strong>03 &nbsp; / &nbsp; PAYMENTS &amp; CONSULTATION</strong></p>
-        <h3>BlackDesck</h3>
-        <p>Consultation platform featuring integrated payments, Stripe Connect payouts, and secure 3D Secure checkout.</p>
-        <p><strong>TECH STACK</strong></p>
-        <p>
-          <code>Laravel</code> <code>React</code> <code>Stripe</code>
-        </p>
-        <p><a href="https://github.com/britsync07-prog/stripepay"><strong>Explore Repository ↗</strong></a></p>
-      </td>
-      <td width="50%" valign="top">
-        <p><strong>04 &nbsp; / &nbsp; FINTECH &amp; AUTOMATION</strong></p>
+        <p><strong>03 &nbsp; / &nbsp; FINTECH &amp; AUTOMATION</strong></p>
         <h3>BritTrade AI</h3>
         <p>Crypto signal engine with automated trade execution and consistent paper-trading and live-trading workflows.</p>
         <p><strong>TECH STACK</strong></p>
@@ -112,10 +102,8 @@ I turn ideas into production-ready products across
         </p>
         <p><a href="https://github.com/britsync07-prog/britTrade"><strong>Explore Repository ↗</strong></a></p>
       </td>
-    </tr>
-    <tr>
       <td width="50%" valign="top">
-        <p><strong>05 &nbsp; / &nbsp; AI &amp; MEDIA ENGINEERING</strong></p>
+        <p><strong>04 &nbsp; / &nbsp; AI &amp; MEDIA ENGINEERING</strong></p>
         <h3>BritTube</h3>
         <p>AI-powered video generation pipeline with a public API and MCP server for programmatic media workflows.</p>
         <p><strong>TECH STACK</strong></p>
@@ -124,20 +112,10 @@ I turn ideas into production-ready products across
         </p>
         <p><a href="https://github.com/britsync07-prog/BritTube"><strong>Explore Repository ↗</strong></a></p>
       </td>
-      <td width="50%" valign="top">
-        <p><strong>06 &nbsp; / &nbsp; EMAIL INFRASTRUCTURE</strong></p>
-        <h3>MailSender</h3>
-        <p>Multi-tenant email infrastructure with SMTP delivery, DKIM/SPF configuration, and automated email warmup.</p>
-        <p><strong>TECH STACK</strong></p>
-        <p>
-          <code>TypeScript</code> <code>PostgreSQL</code> <code>Redis</code>
-        </p>
-        <p><a href="https://github.com/britsync07-prog/mailsender"><strong>Explore Repository ↗</strong></a></p>
-      </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <p><strong>07 &nbsp; / &nbsp; AI &amp; AUTOMATION</strong></p>
+        <p><strong>05 &nbsp; / &nbsp; AI &amp; AUTOMATION</strong></p>
         <h3>AI Interview Report Generator</h3>
         <p>AI-powered interview analysis platform that generates personalized interview reports, evaluates candidate profiles, identifies skill gaps, and provides actionable preparation insights.</p>
         <p><strong>TECH STACK</strong></p>
@@ -148,7 +126,7 @@ I turn ideas into production-ready products across
         <p><a href="https://github.com/r-akib-77/AI_interview_report_generator"><strong>Explore Repository ↗</strong></a></p>
       </td>
       <td width="50%" valign="top">
-        <p><strong>08 &nbsp; / &nbsp; FINTECH &amp; AUTOMATION</strong></p>
+        <p><strong>06 &nbsp; / &nbsp; FINTECH &amp; AUTOMATION</strong></p>
         <h3>BritTrade</h3>
         <p>Automated trading system featuring RSI-based entry conditions and Dollar-Cost Averaging (DCA) strategies, with Telegram bot integration for trading automation and updates.</p>
         <p><strong>TECH STACK</strong></p>
