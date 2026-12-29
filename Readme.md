@@ -196,8 +196,6 @@ I turn ideas into production-ready products across
       <td align="center" valign="middle"><strong>Frontend</strong></td>
       <td valign="middle">
         <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,sass" height="48" alt="React, Next.js, HTML, CSS, Tailwind CSS, Sass"/>
-        &nbsp;&nbsp;&nbsp;
-        <code>React Native</code> <code>Expo</code>
       </td>
     </tr>
     <tr>
@@ -210,8 +208,6 @@ I turn ideas into production-ready products across
       <td align="center" valign="middle"><strong>Databases</strong></td>
       <td valign="middle">
         <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,redis,prisma,postgres" height="48" alt="MongoDB, MySQL, SQLite, Redis, Prisma, PostgreSQL"/>
-        &nbsp;&nbsp;&nbsp;
-        <code>Drizzle</code>
       </td>
     </tr>
     <tr>
@@ -240,8 +236,6 @@ I turn ideas into production-ready products across
         <img src="https://skillicons.dev/icons?i=vitest,postman" height="48" alt="Vitest, Postman"/>
         &nbsp;&nbsp;&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" height="48" alt="Playwright"/>
-        &nbsp;&nbsp;&nbsp;
-        <code>Supertest</code>
       </td>
     </tr>
   </tbody>
