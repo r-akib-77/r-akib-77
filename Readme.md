@@ -135,6 +135,30 @@ I turn ideas into production-ready products across
         <p><a href="https://github.com/britsync07-prog/mailsender"><strong>Explore Repository ↗</strong></a></p>
       </td>
     </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <p><strong>07 &nbsp; / &nbsp; AI &amp; AUTOMATION</strong></p>
+        <h3>AI Interview Report Generator</h3>
+        <p>AI-powered interview analysis platform that generates personalized interview reports, evaluates candidate profiles, identifies skill gaps, and provides actionable preparation insights.</p>
+        <p><strong>TECH STACK</strong></p>
+        <p>
+          <code>React</code> <code>Node.js</code> <code>Express</code>
+          <code>MongoDB</code> <code>AI</code>
+        </p>
+        <p><a href="https://github.com/r-akib-77/AI_interview_report_generator"><strong>Explore Repository ↗</strong></a></p>
+      </td>
+      <td width="50%" valign="top">
+        <p><strong>08 &nbsp; / &nbsp; FINTECH &amp; AUTOMATION</strong></p>
+        <h3>BritTrade</h3>
+        <p>Automated trading system featuring RSI-based entry conditions and Dollar-Cost Averaging (DCA) strategies, with Telegram bot integration for trading automation and updates.</p>
+        <p><strong>TECH STACK</strong></p>
+        <p>
+          <code>JavaScript</code> <code>Node.js</code> <code>React</code>
+          <code>MongoDB</code> <code>Telegram API</code>
+        </p>
+        <p><a href="https://github.com/r-akib-77/britTrade"><strong>Explore Repository ↗</strong></a></p>
+      </td>
+    </tr>
   </tbody>
 </table>
 
