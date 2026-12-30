@@ -189,7 +189,7 @@ I turn ideas into production-ready products across
         <strong>Languages</strong>
       </td>
       <td width="80%" valign="middle">
-        <img src="https://skillicons.dev/icons?i=c,cpp,go,ts,js,python,php" height="48" alt="C, C++, Go ,TypeScript, JavaScript, Python, PHP"/>
+        <img src="https://skillicons.dev/icons?i=c,cpp,go,rust,ts,js,python,php" height="48" alt="C, C++, Go, Rust, TypeScript, JavaScript, Python, PHP"/>
       </td>
     </tr>
     <tr>
