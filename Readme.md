@@ -201,7 +201,7 @@ I turn ideas into production-ready products across
     <tr>
       <td align="center" valign="middle"><strong>Backend</strong></td>
       <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel,wordpress,graphql,dotnet" height="48" alt="Node.js, Express, FastAPI, Laravel, WordPress, GraphQL, .NET Web API"/>
+        <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,laravel,wordpress,graphql,dotnet" height="48" alt="Node.js, Express, FastAPI, Django, Laravel, WordPress, GraphQL, .NET Web API"/>
       </td>
     </tr>
     <tr>
