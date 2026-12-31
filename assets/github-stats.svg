@@ -7,11 +7,11 @@
 <text x="665" y="66" font-size="20" fill="#38BDF8" font-weight="700">TOP LANGUAGES</text>
 <text x="665" y="105" font-size="13" fill="#64748B" >public repos, by bytes</text>
 <text x="55" y="165" font-size="14" fill="#CBD5E1" >PUBLIC COMMITS</text>
-<text x="55" y="195" font-size="26" fill="#F8FAFC" font-weight="700">219</text>
+<text x="55" y="195" font-size="26" fill="#F8FAFC" font-weight="700">221</text>
 <text x="230" y="165" font-size="14" fill="#CBD5E1" >REPOSITORIES</text>
 <text x="230" y="195" font-size="26" fill="#F8FAFC" font-weight="700">46</text>
 <text x="410" y="165" font-size="14" fill="#CBD5E1" >LAST 12 MONTHS</text>
-<text x="410" y="195" font-size="26" fill="#F8FAFC" font-weight="700">253</text>
+<text x="410" y="195" font-size="26" fill="#F8FAFC" font-weight="700">255</text>
 <text x="55" y="245" font-size="14" fill="#CBD5E1" >CONTRIBUTION ACTIVITY</text>
 <rect x="55" y="262" width="13" height="13" rx="3" fill="#0891B2"/>
 <rect x="55" y="279" width="13" height="13" rx="3" fill="#0E7490"/>
@@ -226,7 +226,8 @@
 <rect x="565" y="262" width="13" height="13" rx="3" fill="#0891B2"/>
 <rect x="565" y="279" width="13" height="13" rx="3" fill="#22D3EE"/>
 <rect x="565" y="296" width="13" height="13" rx="3" fill="#06B6D4"/>
-<rect x="565" y="313" width="13" height="13" rx="3" fill="#164E63"/>
+<rect x="565" y="313" width="13" height="13" rx="3" fill="#0E7490"/>
+<rect x="565" y="330" width="13" height="13" rx="3" fill="#164E63"/>
 <text x="665" y="160" font-size="14" fill="#F8FAFC" >TypeScript</text>
 <text x="945" y="160" font-size="14" fill="#38BDF8" text-anchor="end">63.2%</text>
 <rect x="665" y="172" width="280" height="8" rx="4" fill="#164E63"/>
