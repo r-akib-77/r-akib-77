@@ -213,7 +213,7 @@ I turn ideas into production-ready products across
     <tr>
       <td align="center" valign="middle"><strong>Automation</strong></td>
       <td valign="middle">
-        <img src="https://cdn.simpleicons.org/n8n" height="42" alt="n8n"/>
+        <img src="./assets/icon-n8n.svg" height="42" alt="n8n"/>
         &nbsp;&nbsp;&nbsp;
         <img src="https://cdn.simpleicons.org/google" height="42" alt="Google APIs"/>
         &nbsp;&nbsp;&nbsp;
@@ -229,7 +229,7 @@ I turn ideas into production-ready products across
     <tr>
       <td align="center" valign="middle"><strong>DevOps</strong></td>
       <td valign="middle">
-        <img src="https://skillicons.dev/icons?i=linux,docker,cloudflare,githubactions,git" height="48" alt="Linux, Docker, Cloudflare, GitHub Actions, Git"/>
+        <img src="https://skillicons.dev/icons?i=linux,docker,cloudflare,aws,githubactions,git" height="48" alt="Linux, Docker, Cloudflare, AWS, GitHub Actions, Git"/>
       </td>
     </tr>
     <tr>
