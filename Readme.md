@@ -220,6 +220,8 @@ I turn ideas into production-ready products across
         <img src="https://cdn.simpleicons.org/telegram" height="42" alt="Telegram Bot API"/>
         &nbsp;&nbsp;&nbsp;
         <img src="https://cdn.simpleicons.org/binance" height="42" alt="Binance API"/>
+        &nbsp;&nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/modelcontextprotocol/38BDF8" height="42" alt="Model Context Protocol (MCP)"/>
         <br/>
         <sub></sub>
       </td>
