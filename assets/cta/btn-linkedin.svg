@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="52" viewBox="0 0 252 52" fill="none">
+  <rect x="1" y="1" width="250" height="50" rx="11" fill="#0B1220" stroke="#1F5A70" stroke-width="1.5"/>
+  <circle cx="29" cy="21" r="3" fill="#38BDF8"/>
+  <circle cx="40" cy="31" r="3" fill="#2DD4BF"/>
+  <path d="M31 23L38 29" stroke="#22D3EE" stroke-width="1.7" stroke-linecap="round"/>
+  <rect x="34" y="15" width="12" height="11" rx="3" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="54" y="31.5" fill="#E2E8F0" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.5">CONNECT ON LINKEDIN</text>
+  <path d="M228 26H238M234 22L238 26L234 30" stroke="#2DD4BF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

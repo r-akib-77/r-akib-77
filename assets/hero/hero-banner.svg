@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020617"/>
+      <stop offset="0.45" stop-color="#061425"/>
+      <stop offset="1" stop-color="#020C17"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#164E63"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="headlineAccent" x1="58" y1="176" x2="420" y2="206" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.55" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="accentVert" x1="41.5" y1="84" x2="41.5" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="664" y1="74" x2="1150" y2="254" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1D31" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#06121F" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="rowGrad" x1="688" y1="0" x2="1126" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E2135" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#0A1828" stop-opacity="0.75"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 20) rotate(90) scale(220 430)">
+      <stop stop-color="#0EA5E9" stop-opacity="0.24"/>
+      <stop offset="0.55" stop-color="#0891B2" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 300) rotate(-28) scale(380 250)">
+      <stop stop-color="#0D9488" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPanel" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 156) rotate(8) scale(300 130)">
+      <stop stop-color="#0EA5E9" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aiAccent" x1="698" y1="216" x2="698" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#164E63" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1200" height="300" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Background layers -->
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect width="1200" height="300" fill="url(#glowCyan)"/>
+    <rect width="1200" height="300" fill="url(#glowTeal)"/>
+    <circle cx="1150" cy="150" r="210" stroke="#38BDF8" stroke-opacity="0.06"/>
+    <circle cx="1150" cy="150" r="160" stroke="#38BDF8" stroke-opacity="0.05"/>
+    <path d="M690 0L1200 300" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1.5"/>
+    <circle cx="636" cy="44" r="1.6" fill="#38BDF8" fill-opacity="0.5"/>
+    <circle cx="1170" cy="268" r="1.6" fill="#2DD4BF" fill-opacity="0.5"/>
+
+    <!-- Terminal title bar -->
+    <path d="M0 56H1200" stroke="#164E63" stroke-opacity="0.65"/>
+    <circle cx="48" cy="29" r="4.2" fill="#F87171"/>
+    <circle cx="66" cy="29" r="4.2" fill="#FBBF24"/>
+    <circle cx="84" cy="29" r="4.2" fill="#34D399"/>
+    <text x="102" y="33.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="12.5">
+      <tspan fill="#E2E8F0" font-weight="600">rakib@dev</tspan><tspan fill="#94A3B8"> : ~/portfolio</tspan>
+    </text>
+
+    <!-- Availability pill -->
+    <rect x="934" y="16" width="214" height="26" rx="13" fill="#0A1F2B" stroke="#155E75"/>
+    <circle cx="953" cy="29" r="6" stroke="#2DD4BF" stroke-opacity="0.35"/>
+    <circle cx="953" cy="29" r="3.4" fill="#2DD4BF"/>
+    <text x="966" y="33" fill="#99F6E4" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="10.5" letter-spacing="1.2" font-weight="600">OPEN TO OPPORTUNITIES</text>
+
+    <!-- Left profile block -->
+    <rect x="40" y="84" width="3" height="152" rx="1.5" fill="url(#accentVert)"/>
+    <text x="60" y="94" fill="#22D3EE" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="11.5" font-weight="700" letter-spacing="2.1">RAKIBUL HASAN</text>
+    <text x="58" y="150" fill="#F8FAFC" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-0.6">FULL-STACK</text>
+    <text x="58" y="205" fill="url(#headlineAccent)" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-0.6">ENGINEER</text>
+    <text x="60" y="235" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14">
+      <tspan fill="#E2E8F0" font-weight="700">Product Builder</tspan><tspan fill="#94A3B8"> · 3+ years shipping web products &amp; business systems</tspan>
+    </text>
+
+    <!-- Right system map panel -->
+    <ellipse cx="930" cy="156" rx="300" ry="130" fill="url(#glowPanel)"/>
+    <rect x="664" y="74" width="486" height="180" rx="16" fill="url(#panelGrad)" stroke="#1D4A5E"/>
+    <path d="M681 75H1133" stroke="#38BDF8" stroke-opacity="0.18"/>
+    <text x="690" y="101" fill="#38BDF8" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="11.5" font-weight="700" letter-spacing="1.1">// SYSTEM MAP</text>
+    <text x="1124" y="101" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="9.5" letter-spacing="1.4">4 LAYERS</text>
+
+    <!-- Layer 01 -->
+    <rect x="688" y="114" width="438" height="26" rx="8" fill="url(#rowGrad)" stroke="#184056"/>
+    <rect x="698" y="121" width="3" height="12" rx="1.5" fill="#38BDF8"/>
+    <text x="712" y="131.5" fill="#E2E8F0" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="12" font-weight="700" letter-spacing="0.7">FRONTEND</text>
+    <text x="1114" y="131" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="10.8">React · Next.js</text>
+
+    <!-- Layer 02 -->
+    <rect x="688" y="146" width="438" height="26" rx="8" fill="url(#rowGrad)" stroke="#184056"/>
+    <rect x="698" y="153" width="3" height="12" rx="1.5" fill="#22D3EE"/>
+    <text x="712" y="163.5" fill="#E2E8F0" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="12" font-weight="700" letter-spacing="0.7">BACKEND</text>
+    <text x="1114" y="163" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="10.8">Node · FastAPI</text>
+
+    <!-- Layer 03 -->
+    <rect x="688" y="178" width="438" height="26" rx="8" fill="url(#rowGrad)" stroke="#184056"/>
+    <rect x="698" y="185" width="3" height="12" rx="1.5" fill="#2DD4BF"/>
+    <text x="712" y="195.5" fill="#E2E8F0" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="12" font-weight="700" letter-spacing="0.7">DATA</text>
+    <text x="1114" y="195" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="10.8">SQL · Prisma</text>
+
+    <!-- Layer 04 -->
+    <rect x="688" y="210" width="438" height="26" rx="8" fill="url(#rowGrad)" stroke="#184056"/>
+    <rect x="698" y="217" width="3" height="12" rx="1.5" fill="url(#aiAccent)"/>
+    <text x="712" y="227.5" fill="#E2E8F0" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="12" font-weight="700" letter-spacing="0.7">AI &amp; AUTOMATION</text>
+    <text x="1114" y="227" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="10.8">MCP · n8n · APIs</text>
+
+    <!-- Footer capability line -->
+    <path d="M318 278H424M776 278H882" stroke="#164E63" stroke-opacity="0.8"/>
+    <circle cx="432" cy="278" r="1.8" fill="#38BDF8" fill-opacity="0.7"/>
+    <circle cx="768" cy="278" r="1.8" fill="#2DD4BF" fill-opacity="0.7"/>
+    <text x="600" y="281.5" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono','Cascadia Code',Consolas,Menlo,monospace" font-size="10.2" letter-spacing="1.6">WEB APPS · BACKEND APIS · AUTOMATION · AI INTEGRATIONS</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="21.25" stroke="url(#border)" stroke-width="1.5"/>
+</svg>
