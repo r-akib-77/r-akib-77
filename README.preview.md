@@ -20,7 +20,7 @@ My work spans SaaS platforms, fintech tools, realtime communication, security-fo
 
 </div>
 
-<table width="100%">
+<table width="100%" align="center">
   <tbody>
     <tr>
       <td width="33%" align="center" valign="top">
